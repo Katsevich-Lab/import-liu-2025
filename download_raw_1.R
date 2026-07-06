@@ -13,6 +13,6 @@ stubs <- c(
   "GSE272457_293T_MCH2_NTlib1-NIH3T3_MCH2_NTlib2_72hr_mix")
 for (st in stubs) for (t in c("barcodes.tsv.gz","features.tsv.gz","matrix.mtx.gz")) {
   f <- paste0(st, "_", t)
-  download.file(paste0(base, URLencode(f)), file.path(raw, f), mode = "wb")
+  download.file(paste0(base, URLencode(f)), paste0(raw, f), mode = "wb")
 }
 cat("downloaded 4 mix samples ->", raw, "\n")
